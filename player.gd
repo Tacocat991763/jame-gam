@@ -1,7 +1,8 @@
 extends CharacterBody2D
+var pos = position.x
+var flip = false
 
-
-const SPEED = 300.0
+@onready var sprite = $Sprite2D
 
 
 
@@ -15,3 +16,7 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("right"):
 		position.x = position.x + 5 
 	move_and_slide()
+	if get_global_mouse_position().x > position.x:
+		sprite.flip_h = true
+	else:
+		sprite.flip_h = false
