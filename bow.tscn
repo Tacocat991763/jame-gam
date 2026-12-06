@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dp27shscoi5nf"]
+
+[ext_resource type="Texture2D" uid="uid://dt2jg47ps6840" path="res://New Piskel-4.png (4).png" id="1_2l2of"]
+[ext_resource type="Script" uid="uid://d3sj2vb4bw4gq" path="res://bow.gd" id="1_2of8d"]
+
+[node name="Bow" type="Node2D" unique_id=1142874557]
+position = Vector2(0, 1)
+scale = Vector2(0.46, 0.46)
+script = ExtResource("1_2of8d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=625223733]
+position = Vector2(41.304344, 2.173914)
+scale = Vector2(0.15658966, 0.3434103)
+texture = ExtResource("1_2l2of")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1784155772]
+position = Vector2(52.173912, -2.173913)
