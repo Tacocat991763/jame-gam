@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://deyt2f53w24qr"]
+
+[ext_resource type="Texture2D" uid="uid://bknicbh27l2yp" path="res://New Piskel-6.png (2).png" id="1_jix8l"]
+[ext_resource type="Texture2D" uid="uid://0wd5oxn0xe01" path="res://New Piskel-7.png (1).png" id="2_glbon"]
+[ext_resource type="Texture2D" uid="uid://cmhgvsfkg0jg4" path="res://New Piskel-8.png (1).png" id="3_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://bgp1kftg8tss0" path="res://New Piskel-9.png (1).png" id="4_qe12f"]
+
+[node name="Main Menu" type="Node2D" unique_id=2116028508]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=2020184857]
+position = Vector2(583, 362.00003)
+scale = Vector2(1.865625, 1.5281249)
+texture = ExtResource("1_jix8l")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=939278232]
+offset_left = 238.0
+offset_top = 2.0
+offset_right = 878.0
+offset_bottom = 642.0
+texture_normal = ExtResource("2_glbon")
+texture_pressed = ExtResource("3_nlkkf")
+texture_hover = ExtResource("4_qe12f")
+stretch_mode = 6
