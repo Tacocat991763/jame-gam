@@ -1,23 +1,41 @@
 [gd_scene format=3 uid="uid://deyt2f53w24qr"]
 
-[ext_resource type="Texture2D" uid="uid://bknicbh27l2yp" path="res://New Piskel-6.png (2).png" id="1_jix8l"]
+[ext_resource type="Texture2D" uid="uid://oo4b2q5v1l66" path="res://New Piskel-10.png (1).png" id="1_jix8l"]
 [ext_resource type="Texture2D" uid="uid://0wd5oxn0xe01" path="res://New Piskel-7.png (1).png" id="2_glbon"]
 [ext_resource type="Texture2D" uid="uid://cmhgvsfkg0jg4" path="res://New Piskel-8.png (1).png" id="3_nlkkf"]
 [ext_resource type="Texture2D" uid="uid://bgp1kftg8tss0" path="res://New Piskel-9.png (1).png" id="4_qe12f"]
+[ext_resource type="Script" uid="uid://dfsnb0dmm1m6n" path="res://texture_button.gd" id="5_glbon"]
+[ext_resource type="PackedScene" uid="uid://bjerrtwl01tcv" path="res://menu_cursor.tscn" id="6_nlkkf"]
+[ext_resource type="PackedScene" uid="uid://cm6tpu83madef" path="res://clickSFX.tscn" id="6_qe12f"]
 
 [node name="Main Menu" type="Node2D" unique_id=2116028508]
 
-[node name="bg" type="Sprite2D" parent="." unique_id=2020184857]
-position = Vector2(583, 362.00003)
-scale = Vector2(1.865625, 1.5281249)
+[node name="bg2" type="Sprite2D" parent="." unique_id=899553797]
+position = Vector2(680, 363)
+scale = Vector2(2.2875, 1.19375)
 texture = ExtResource("1_jix8l")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=939278232]
-offset_left = 238.0
-offset_top = 2.0
-offset_right = 878.0
-offset_bottom = 642.0
+offset_left = 440.0
+offset_top = 136.0
+offset_right = 747.4264
+offset_bottom = 428.0
 texture_normal = ExtResource("2_glbon")
 texture_pressed = ExtResource("3_nlkkf")
 texture_hover = ExtResource("4_qe12f")
+ignore_texture_size = true
 stretch_mode = 6
+script = ExtResource("5_glbon")
+
+[node name="AudioStreamPlayer2D" parent="TextureButton" unique_id=193650183 instance=ExtResource("6_qe12f")]
+position = Vector2(-440, -136)
+
+[node name="Timer" type="Timer" parent="TextureButton" unique_id=247881986]
+wait_time = 0.231
+one_shot = true
+
+[node name="Menu Cursor" parent="." unique_id=522423977 instance=ExtResource("6_nlkkf")]
+position = Vector2(130, 579)
+
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]
+[connection signal="timeout" from="TextureButton/Timer" to="TextureButton" method="_on_timer_timeout"]

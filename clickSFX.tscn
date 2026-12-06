@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cm6tpu83madef"]
+
+[ext_resource type="AudioStream" uid="uid://booa2w1xnwlw1" path="res://matthewvakaliuk73627-mouse-click-290204.mp3" id="1_38ugp"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" unique_id=193650183]
+stream = ExtResource("1_38ugp")
