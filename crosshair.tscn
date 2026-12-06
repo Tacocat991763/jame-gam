@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://blndt5ictwfcq"]
+
+[ext_resource type="Script" uid="uid://dw1e83u77miim" path="res://crosshair.gd" id="1_ly6fr"]
+[ext_resource type="Texture2D" uid="uid://8eqiv22nlwle" path="res://black-corsshair-v1.png" id="1_rtxwy"]
+
+[node name="Crosshair" type="Node2D" unique_id=450969150]
+script = ExtResource("1_ly6fr")
+
+[node name="BlackCorsshairV1" type="Sprite2D" parent="." unique_id=667088929]
+texture = ExtResource("1_rtxwy")
