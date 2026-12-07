@@ -1,25 +1,22 @@
 [gd_scene format=3 uid="uid://wn1rlvf4om1g"]
 
-[ext_resource type="Texture2D" uid="uid://c1pi8yshcm5um" path="res://PlaceholderPlayer.png" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://bsfskoggw1d7r" path="res://player.gd" id="1_onrkg"]
-[ext_resource type="PackedScene" uid="uid://dp27shscoi5nf" path="res://bow.tscn" id="3_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://bp7xk7qxpf6mo" path="res://mainCharacter/exportMainCharacter/characterFront.png" id="2_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
-size = Vector2(69, 163)
+size = Vector2(69, 177.82994)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=883413094]
 script = ExtResource("1_onrkg")
 
-[node name="Bow" parent="." unique_id=1142874557 node_paths=PackedStringArray("player") instance=ExtResource("3_i3pqv")]
-position = Vector2(64.99999, -24.999998)
-scale = Vector2(0.46000004, 0.46000007)
-player = NodePath("..")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1979104578]
-position = Vector2(-1.5, -3.5)
+position = Vector2(-1.5, -10.697136)
 scale = Vector2(1, 0.9706224)
 shape = SubResource("RectangleShape2D_8q1g1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1082086742]
-scale = Vector2(0.24475437, 0.24828109)
-texture = ExtResource("1_4flbx")
+position = Vector2(4.7683716e-07, -10)
+scale = Vector2(3.444, 3.448)
+texture = ExtResource("2_onrkg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprite2D" unique_id=1985309147]
