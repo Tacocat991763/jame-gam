@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dcsnrp7hwf084"]
+
+[ext_resource type="Script" uid="uid://daokngv5v5yrj" path="res://cursor.gd" id="1_e4vdg"]
+[ext_resource type="Texture2D" path="res://New Piskel-11.png (2).png" id="2_qf7gk"]
+[ext_resource type="AudioStream" path="res://matthewvakaliuk73627-mouse-click-290204.mp3" id="3_76ls5"]
+
+[node name="cursor" type="Node2D" unique_id=1283292643]
+script = ExtResource("1_e4vdg")
+
+[node name="texture" type="Sprite2D" parent="." unique_id=1421759715]
+position = Vector2(0, -1)
+scale = Vector2(0.06523436, 0.06523436)
+texture = ExtResource("2_qf7gk")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1525197594]
+stream = ExtResource("3_76ls5")

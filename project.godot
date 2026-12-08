@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="jame gam"
-run/main_scene="uid://bvdmcstkwomn4"
+run/main_scene="uid://deyt2f53w24qr"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
