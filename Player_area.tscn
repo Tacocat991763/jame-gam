@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://wn1rlvf4om1g" path="res://player.tscn" id="1_l75r8"]
 [ext_resource type="PackedScene" uid="uid://blndt5ictwfcq" path="res://crosshair.tscn" id="1_lqvul"]
 [ext_resource type="AudioStream" uid="uid://blt85s3e5kt8j" path="res://jamegamsongV2.wav" id="3_u3ia2"]
+[ext_resource type="PackedScene" uid="uid://dm1ag3ay3l05s" path="res://enemy.tscn" id="4_x4asi"]
 
 [node name="Node2D" type="Node2D" unique_id=656471555]
 scale = Vector2(0.8400006, 1)
@@ -15,3 +16,6 @@ position = Vector2(667.8567, 475)
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1157508255]
 stream = ExtResource("3_u3ia2")
 autoplay = true
+
+[node name="Enemy" parent="." unique_id=2112138362 instance=ExtResource("4_x4asi")]
+position = Vector2(291.66647, 92)

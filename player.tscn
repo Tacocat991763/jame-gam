@@ -113,7 +113,7 @@ scale = Vector2(3.444, 3.448)
 position = Vector2(-0.29036018, 1.1920929e-07)
 sprite_frames = SubResource("SpriteFrames_i3pqv")
 animation = &"idle"
-frame_progress = 0.7015795
+frame_progress = 0.91895986
 
 [node name="Bow" parent="." unique_id=1142874557 instance=ExtResource("3_i3pqv")]
 position = Vector2(29, -22)
