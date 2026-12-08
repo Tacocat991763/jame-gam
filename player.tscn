@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bsfskoggw1d7r" path="res://player.gd" id="1_onrkg"]
 [ext_resource type="Texture2D" uid="uid://bp7xk7qxpf6mo" path="res://mainCharacter/exportMainCharacter/characterFront.png" id="2_onrkg"]
+[ext_resource type="PackedScene" uid="uid://dp27shscoi5nf" path="res://bow.tscn" id="3_i3pqv"]
 [ext_resource type="Texture2D" uid="uid://t7xv83com4gn" path="res://mainCharacter/exportMainCharacter/characterBack.png" id="3_urp6f"]
 [ext_resource type="Texture2D" uid="uid://6xdo01u1m6hg" path="res://mainCharacter/exportMainCharacter/characterBackFootLeft.png" id="4_bwjto"]
 [ext_resource type="Texture2D" uid="uid://cv1u0x78p5b2h" path="res://mainCharacter/exportMainCharacter/characterBackFootRight.png" id="5_606se"]
@@ -111,5 +112,8 @@ scale = Vector2(3.444, 3.448)
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprite2D" unique_id=1985309147]
 position = Vector2(-0.29036018, 1.1920929e-07)
 sprite_frames = SubResource("SpriteFrames_i3pqv")
-animation = &"walkLeft"
-frame_progress = 0.72938025
+animation = &"idle"
+frame_progress = 0.7015795
+
+[node name="Bow" parent="." unique_id=1142874557 instance=ExtResource("3_i3pqv")]
+position = Vector2(29, -22)

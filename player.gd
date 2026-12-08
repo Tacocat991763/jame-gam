@@ -9,12 +9,18 @@ var flip = false
 func _process(delta: float) -> void:
 	if Input.is_action_pressed("up"):
 		position.y = position.y - 5 
-	if Input.is_action_pressed("down"):
+		$Sprite2D/AnimatedSprite2D.play("walkBack")
+	else: if Input.is_action_pressed("down"):
 		position.y = position.y + 5 
-	if Input.is_action_pressed("left"):
+		$Sprite2D/AnimatedSprite2D.play("walkFront")
+	else: if Input.is_action_pressed("left"):
 		position.x = position.x - 5 
-	if Input.is_action_pressed("right"):
+		$Sprite2D/AnimatedSprite2D.play("walkLeft")
+	else: if Input.is_action_pressed("right"):
 		position.x = position.x + 5 
+		$Sprite2D/AnimatedSprite2D.play("walkRight")
+	else:
+		$Sprite2D/AnimatedSprite2D.play("idle")
 	move_and_slide()
 	if get_global_mouse_position().x > position.x:
 		sprite.flip_h = true
