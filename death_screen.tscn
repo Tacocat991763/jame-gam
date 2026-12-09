@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bulemk144xbd0"]
+
+[ext_resource type="Texture2D" uid="uid://bknicbh27l2yp" path="res://New Piskel-6.png (2).png" id="1_y0ggs"]
+[ext_resource type="Texture2D" uid="uid://balqg180h1s14" path="res://New Piskel-1.png (11).png" id="2_hhlqb"]
+[ext_resource type="FontFile" uid="uid://pevla3aq0yuy" path="res://upheavtt.ttf" id="3_f562y"]
+[ext_resource type="FontFile" uid="uid://v61xxggqa2vk" path="res://OptimusPrinceps.ttf" id="4_s44ck"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gd78m"]
+font = ExtResource("3_f562y")
+font_size = 100
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
+font = ExtResource("4_s44ck")
+font_size = 100
+font_color = Color(0.6740206, 0, 0.07086948, 1)
+
+[node name="Death Screen" type="Node2D" unique_id=697554884]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1008594748]
+position = Vector2(584, 349)
+scale = Vector2(1.88125, 1.1343749)
+texture = ExtResource("1_y0ggs")
+
+[node name="Banner" type="Sprite2D" parent="." unique_id=1041175847]
+position = Vector2(599, 188)
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("2_hhlqb")
+
+[node name="Stay Determined!" type="Label" parent="." unique_id=1628592753]
+offset_left = 128.0
+offset_top = 296.0
+offset_right = 1063.0
+offset_bottom = 572.0
+text = "Don't give Up, 
+stay determined! 
+"
+label_settings = SubResource("LabelSettings_gd78m")
+
+[node name="you died" type="Label" parent="." unique_id=2052367368]
+offset_left = 376.0
+offset_top = 141.0
+offset_right = 831.0
+offset_bottom = 231.0
+text = "You Died"
+label_settings = SubResource("LabelSettings_8q1g1")

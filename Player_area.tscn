@@ -17,5 +17,6 @@ position = Vector2(667.8567, 475)
 stream = ExtResource("3_u3ia2")
 autoplay = true
 
-[node name="Enemy" parent="." unique_id=2112138362 instance=ExtResource("4_x4asi")]
+[node name="Enemy" parent="." unique_id=2112138362 node_paths=PackedStringArray("player") instance=ExtResource("4_x4asi")]
 position = Vector2(291.66647, 92)
+player = NodePath("../CharacterBody2D")
