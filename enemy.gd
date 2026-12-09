@@ -4,11 +4,13 @@ extends CharacterBody2D
 var speed = 200
 var playerChase = false
 var Player = null
-var health = 1
+var EnemyHealth = 1
 
 func _process(delta: float) -> void:
 	if playerChase:
 		position += (player.position - position)/speed
+	if EnemyHealth <= 0:
+		hide()
 
 func _on_chase_area_body_entered(body: Node2D) -> void:
 	player = body

@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://balqg180h1s14" path="res://New Piskel-1.png (11).png" id="2_hhlqb"]
 [ext_resource type="FontFile" uid="uid://pevla3aq0yuy" path="res://upheavtt.ttf" id="3_f562y"]
 [ext_resource type="FontFile" uid="uid://v61xxggqa2vk" path="res://OptimusPrinceps.ttf" id="4_s44ck"]
+[ext_resource type="Script" uid="uid://bcbwnr1eeru13" path="res://play_again.gd" id="5_hhlqb"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_gd78m"]
 font = ExtResource("3_f562y")
@@ -44,3 +45,14 @@ offset_right = 831.0
 offset_bottom = 231.0
 text = "You Died"
 label_settings = SubResource("LabelSettings_8q1g1")
+
+[node name="PlayAgain" type="Button" parent="." unique_id=995823222]
+offset_left = 444.0
+offset_top = 524.0
+offset_right = 723.0
+offset_bottom = 601.0
+theme_override_font_sizes/font_size = 50
+text = "Play Again?"
+script = ExtResource("5_hhlqb")
+
+[connection signal="pressed" from="PlayAgain" to="PlayAgain" method="_on_pressed"]
