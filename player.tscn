@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://dr68a2ssd8bnm" path="res://mainCharacter/exportMainCharacter/characterSideRight.png" id="11_5tmop"]
 [ext_resource type="Texture2D" uid="uid://bl58ywwhsgd27" path="res://mainCharacter/exportMainCharacter/characterSideRightFootLeft.png" id="12_7ahtn"]
 [ext_resource type="Texture2D" uid="uid://bvmhh4tqgfyam" path="res://mainCharacter/exportMainCharacter/characterSideRightFootRight.png" id="13_7lmhl"]
+[ext_resource type="AudioStream" uid="uid://bmj7sj8sc6t1b" path="res://jamegamDeathSFX.wav" id="15_606se"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
 size = Vector2(69, 177.82994)
@@ -113,7 +114,15 @@ scale = Vector2(3.444, 3.448)
 position = Vector2(-0.29036018, 1.1920929e-07)
 sprite_frames = SubResource("SpriteFrames_i3pqv")
 animation = &"idle"
-frame_progress = 0.91895986
+frame_progress = 0.739881
 
 [node name="Bow" parent="." unique_id=1142874557 instance=ExtResource("3_i3pqv")]
 position = Vector2(29, -22)
+
+[node name="Timer" type="Timer" parent="." unique_id=1694628852]
+wait_time = 0.393
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1552347881]
+stream = ExtResource("15_606se")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

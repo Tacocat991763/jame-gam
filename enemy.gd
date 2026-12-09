@@ -1,9 +1,10 @@
 extends CharacterBody2D
 
-
-var speed = 25
+@export var player: CharacterBody2D
+var speed = 200
 var playerChase = false
-var player = null
+var Player = null
+var health = 1
 
 func _process(delta: float) -> void:
 	if playerChase:
@@ -16,3 +17,16 @@ func _on_chase_area_body_entered(body: Node2D) -> void:
 func _on_chase_area_body_exited(body: Node2D) -> void:
 	player = null
 	playerChase = false
+
+
+func _on_hitbox_body_entered(body: CharacterBody2D) -> void:
+	$Timer.start()
+
+
+func _on_timer_timeout() -> void:
+	player.PlayerHealth -= 2
+	$Timer.start()
+
+
+func _on_hitbox_body_exited(body: Node2D) -> void:
+	$Timer.stop()
