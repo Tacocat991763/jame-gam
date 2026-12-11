@@ -1,7 +1,7 @@
 extends CharacterBody2D
 var pos = position.x
 var flip = false
-var speed = 10
+var speed = 5
 var PlayerHealth = 10
 @onready var sprite = $Sprite2D
 
@@ -12,7 +12,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if get_tree().current_scene.scene_file_path == "res://death_screen.tscn":
 		$AudioStreamPlayer2D.play()
-	print(PlayerHealth)
 	if Input.is_action_pressed("up"):
 		position.y = position.y - speed 
 		$Sprite2D/AnimatedSprite2D.play("walkBack")

@@ -11,7 +11,10 @@ func _process(delta: float) -> void:
 func _on_visible_on_screen_notifier_2d_screen_exited() -> void:
 	queue_free()
 
+func _on_hitbox_area_entered(area: Area2D) -> void:
+	if area.name == "Hitbox":
+		var enemy = area.get_parent()
 
-func _on_hitbox_body_entered(body: Node2D) -> void:
-	if body == %Sprite2D:
-		enemy.EnemyHealth -= 5
+		if enemy.has_method("damage"):
+			enemy.damage()
+			queue_free()
