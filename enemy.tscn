@@ -3,18 +3,26 @@
 [ext_resource type="Script" uid="uid://8kxs4klh4dvg" path="res://enemy.gd" id="1_4gyqm"]
 [ext_resource type="Texture2D" uid="uid://v4580yid2sux" path="res://d31bdd18-a39f-4453-aea5-7091ecda0cc7_removalai_preview.png" id="2_qi2p4"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
+size = Vector2(136, 98)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4gyqm"]
 size = Vector2(135, 96.5)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_8q1g1"]
 radius = 441.01813
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
-size = Vector2(136, 98)
-
 [node name="Enemy" type="CharacterBody2D" unique_id=2112138362 node_paths=PackedStringArray("player")]
 script = ExtResource("1_4gyqm")
 player = NodePath(".")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=2061415186]
+collision_layer = 3
+collision_mask = 3
+
+[node name="hitboxCollision" type="CollisionShape2D" parent="Hitbox" unique_id=1362248148]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_8q1g1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=320096943]
 position = Vector2(-2.5, -0.25)
@@ -31,17 +39,12 @@ texture = ExtResource("2_qi2p4")
 position = Vector2(-1, 1)
 shape = SubResource("CircleShape2D_8q1g1")
 
-[node name="Hitbox" type="Area2D" parent="." unique_id=2061415186]
-
-[node name="hitboxCollision" type="CollisionShape2D" parent="Hitbox" unique_id=1362248148]
-position = Vector2(-2, 0)
-shape = SubResource("RectangleShape2D_8q1g1")
-
 [node name="Timer" type="Timer" parent="." unique_id=1266081326]
 wait_time = 0.246
 
-[connection signal="body_entered" from="ChaseArea" to="." method="_on_chase_area_body_entered"]
-[connection signal="body_exited" from="ChaseArea" to="." method="_on_chase_area_body_exited"]
+[connection signal="kill" from="." to="." method="_on_kill"]
 [connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
 [connection signal="body_exited" from="Hitbox" to="." method="_on_hitbox_body_exited"]
+[connection signal="body_entered" from="ChaseArea" to="." method="_on_chase_area_body_entered"]
+[connection signal="body_exited" from="ChaseArea" to="." method="_on_chase_area_body_exited"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

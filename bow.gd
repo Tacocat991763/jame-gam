@@ -21,3 +21,4 @@ func _process(delta: float) -> void:
 		get_tree().root.add_child(arrow_instance)
 		arrow_instance.global_position = arrowStart.global_position
 		arrow_instance.rotation = rotation
+		

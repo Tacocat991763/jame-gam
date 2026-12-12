@@ -20,10 +20,13 @@ position = Vector2(46, 141)
 rect = Rect2(-264, -333, 456, 461)
 
 [node name="hitbox" type="Area2D" parent="." unique_id=13360207]
+collision_layer = 2
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=1444615264]
 position = Vector2(-2, 0)
 shape = SubResource("RectangleShape2D_8q1g1")
 
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="area_entered" from="hitbox" to="." method="_on_hitbox_area_entered"]
 [connection signal="body_entered" from="hitbox" to="." method="_on_hitbox_body_entered"]

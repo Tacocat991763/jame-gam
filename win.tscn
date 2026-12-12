@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bwppvypccv5fg"]
+
+[ext_resource type="Texture2D" uid="uid://bknicbh27l2yp" path="res://New Piskel-6.png (2).png" id="1_tmki8"]
+[ext_resource type="FontFile" uid="uid://pevla3aq0yuy" path="res://upheavtt.ttf" id="2_yblwc"]
+[ext_resource type="Script" uid="uid://cpvfl38pwfx6c" path="res://credits.gd" id="3_u4bre"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
+font = ExtResource("2_yblwc")
+font_size = 100
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gd78m"]
+font = ExtResource("2_yblwc")
+font_size = 50
+font_color = Color(0, 0, 0, 1)
+
+[node name="win" type="Node2D" unique_id=2034692423]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=517457335]
+position = Vector2(770.0001, 139.99982)
+scale = Vector2(7.828125, 4.0499997)
+texture = ExtResource("1_tmki8")
+
+[node name="Label" type="Label" parent="." unique_id=387172877]
+offset_left = 400.0
+offset_top = 2.0
+offset_right = 805.0
+offset_bottom = 92.0
+text = "You Win"
+label_settings = SubResource("LabelSettings_8q1g1")
+
+[node name="Label2" type="Label" parent="." unique_id=1533072656]
+offset_left = 4.0
+offset_top = 114.0
+offset_right = 1499.0
+offset_bottom = 650.0
+text = "But have you really won? Do you, yes you,
+do you think that you are a good person? 
+Remeber all of those numbers 
+that came out of those enemies that
+you killed? 
+They represent the pain that you have
+caused to them you monster. 
+They were just defending themselves,
+they felt threatened by your weapon. 
+You /InsertPlayerNameHere are truely
+an evil monster"
+label_settings = SubResource("LabelSettings_gd78m")
+
+[node name="Credits" type="Button" parent="." unique_id=319175751]
+offset_left = 872.0
+offset_top = 20.0
+offset_right = 1085.0
+offset_bottom = 101.0
+theme_override_fonts/font = ExtResource("2_yblwc")
+theme_override_font_sizes/font_size = 50
+text = "Credits"
+script = ExtResource("3_u4bre")
+
+[connection signal="pressed" from="Credits" to="Credits" method="_on_pressed"]

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dy1yw2ugsy4ha"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_8q1g1"]
+b = Vector2(0, 1184)
+
+[node name="Node2D" type="Node2D" unique_id=1178870251]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=862633763]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1338621308]
+shape = SubResource("SegmentShape2D_8q1g1")

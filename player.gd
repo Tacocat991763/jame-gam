@@ -10,6 +10,7 @@ func _ready() -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _process(delta: float) -> void:
+	$Wheel/AnimationPlayer.play("spin")
 	if get_tree().current_scene.scene_file_path == "res://death_screen.tscn":
 		$AudioStreamPlayer2D.play()
 	if Input.is_action_pressed("up"):
