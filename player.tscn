@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://bl58ywwhsgd27" path="res://mainCharacter/exportMainCharacter/characterSideRightFootLeft.png" id="12_7ahtn"]
 [ext_resource type="Texture2D" uid="uid://bvmhh4tqgfyam" path="res://mainCharacter/exportMainCharacter/characterSideRightFootRight.png" id="13_7lmhl"]
 [ext_resource type="AudioStream" uid="uid://bmj7sj8sc6t1b" path="res://jamegamDeathSFX.wav" id="15_606se"]
+[ext_resource type="PackedScene" uid="uid://cdr2i8liqt7gt" path="res://wheel.tscn" id="16_u1c27"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
 size = Vector2(69, 177.82994)
@@ -101,6 +102,8 @@ animations = [{
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=883413094]
 script = ExtResource("1_onrkg")
 
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1823862597]
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1979104578]
 position = Vector2(-1.5, -10.697136)
 scale = Vector2(1, 0.9706224)
@@ -124,5 +127,9 @@ wait_time = 0.393
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1552347881]
 stream = ExtResource("15_606se")
+
+[node name="Wheel" parent="." unique_id=235703414 instance=ExtResource("16_u1c27")]
+position = Vector2(534, 267)
+scale = Vector2(5.2916656, 5.791666)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

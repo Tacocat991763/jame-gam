@@ -31,8 +31,8 @@ func _on_pressed() -> void:
 [node name="Main Menu" type="Node2D" unique_id=2116028508]
 
 [node name="bg" type="Sprite2D" parent="." unique_id=1841276568]
-position = Vector2(544.5, 318.5)
-scale = Vector2(2.0921874, 1.3703125)
+position = Vector2(590.0001, 596)
+scale = Vector2(6.1437497, 3.9781249)
 texture = ExtResource("1_jix8l")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=939278232]

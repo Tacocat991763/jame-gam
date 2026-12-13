@@ -2,11 +2,38 @@
 
 [ext_resource type="PackedScene" uid="uid://wn1rlvf4om1g" path="res://player.tscn" id="1_l75r8"]
 [ext_resource type="PackedScene" uid="uid://blndt5ictwfcq" path="res://crosshair.tscn" id="1_lqvul"]
+[ext_resource type="Texture2D" uid="uid://cn2evh6iiurm2" path="res://Map.png" id="1_wwjvs"]
 [ext_resource type="AudioStream" uid="uid://blt85s3e5kt8j" path="res://jamegamsongV2.wav" id="3_u3ia2"]
 [ext_resource type="PackedScene" uid="uid://dm1ag3ay3l05s" path="res://enemy.tscn" id="4_x4asi"]
+[ext_resource type="Texture2D" uid="uid://bknicbh27l2yp" path="res://New Piskel-6.png (2).png" id="6_kb0g1"]
 
 [node name="Node2D" type="Node2D" unique_id=656471555]
 scale = Vector2(0.8400006, 1)
+
+[node name="bg4" type="Sprite2D" parent="." unique_id=270187659]
+position = Vector2(5491.6636, -37.99951)
+scale = Vector2(9.252226, 12.3125)
+texture = ExtResource("6_kb0g1")
+
+[node name="bg3" type="Sprite2D" parent="." unique_id=1953151204]
+position = Vector2(1291.6658, -2429)
+scale = Vector2(8.794637, 4.871875)
+texture = ExtResource("6_kb0g1")
+
+[node name="bg2" type="Sprite2D" parent="." unique_id=2013763361]
+position = Vector2(-3070.2358, -539.5)
+scale = Vector2(7.6116014, 13.635938)
+texture = ExtResource("6_kb0g1")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1656839299]
+position = Vector2(989.2851, 2374)
+scale = Vector2(5.074401, 4.575)
+texture = ExtResource("6_kb0g1")
+
+[node name="Gamba" type="Sprite2D" parent="." unique_id=289849400]
+position = Vector2(944.047, 20.99997)
+scale = Vector2(1.2347223, 1.2347223)
+texture = ExtResource("1_wwjvs")
 
 [node name="Crosshair" parent="." unique_id=450969150 instance=ExtResource("1_lqvul")]
 
@@ -20,3 +47,24 @@ autoplay = true
 [node name="Enemy" parent="." unique_id=2112138362 node_paths=PackedStringArray("player") instance=ExtResource("4_x4asi")]
 position = Vector2(291.66647, 92)
 player = NodePath("../CharacterBody2D")
+
+[node name="Enemy2" parent="." unique_id=405545429 instance=ExtResource("4_x4asi")]
+position = Vector2(1235.7134, -71)
+
+[node name="Enemy3" parent="." unique_id=64997935 instance=ExtResource("4_x4asi")]
+position = Vector2(2011.9033, 495)
+
+[node name="Enemy4" parent="." unique_id=947455253 instance=ExtResource("4_x4asi")]
+position = Vector2(-280.95218, -608)
+
+[node name="Enemy5" parent="." unique_id=608318855 instance=ExtResource("4_x4asi")]
+position = Vector2(742.8566, -577)
+
+[node name="Enemy6" parent="." unique_id=993129301 instance=ExtResource("4_x4asi")]
+position = Vector2(2142.8557, -541)
+
+[node name="Enemy7" parent="." unique_id=2020852562 instance=ExtResource("4_x4asi")]
+position = Vector2(-433.33304, 26)
+
+[node name="Enemy8" parent="." unique_id=97992122 instance=ExtResource("4_x4asi")]
+position = Vector2(1969.0463, -65)

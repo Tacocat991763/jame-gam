@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cxy4txd1smam3"]
+
+[ext_resource type="Texture2D" uid="uid://bknicbh27l2yp" path="res://New Piskel-6.png (2).png" id="1_c1t8d"]
+[ext_resource type="FontFile" uid="uid://pevla3aq0yuy" path="res://upheavtt.ttf" id="2_g4wvt"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
+font = ExtResource("2_g4wvt")
+font_size = 50
+font_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" unique_id=1991546316]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=720242970]
+position = Vector2(652, -694.00024)
+scale = Vector2(7.1625, 10.950002)
+texture = ExtResource("1_c1t8d")
+
+[node name="Label" type="Label" parent="." unique_id=843253168]
+offset_left = 88.0
+offset_top = 274.0
+offset_right = 1110.0
+offset_bottom = 369.0
+text = "A game made by Connor, Finn, and David
+"
+label_settings = SubResource("LabelSettings_8q1g1")
