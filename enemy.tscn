@@ -1,143 +1,34 @@
 [gd_scene format=3 uid="uid://dm1ag3ay3l05s"]
 
 [ext_resource type="Script" uid="uid://8kxs4klh4dvg" path="res://enemy.gd" id="1_4gyqm"]
-[ext_resource type="Texture2D" uid="uid://bj2p62okrul40" path="res://skelFront.png" id="2_4gyqm"]
-[ext_resource type="Texture2D" uid="uid://gmh6myb7uoxt" path="res://skeleright1.png" id="2_dxifv"]
-[ext_resource type="Texture2D" uid="uid://cfc2jggh27w5y" path="res://skeleleft1.png" id="2_g2u8i"]
-[ext_resource type="Texture2D" uid="uid://b2fuykwpw1gqx" path="res://skeleleft2.png" id="3_otto8"]
-[ext_resource type="Texture2D" uid="uid://b12h673n75xua" path="res://skeleright2.png" id="3_pwjut"]
-[ext_resource type="Texture2D" uid="uid://bb67ifd0pyaqg" path="res://skeleleft3.png" id="4_8q82m"]
-[ext_resource type="Texture2D" uid="uid://bvcgvb8rkqv2l" path="res://skeleright3.png" id="4_n0g06"]
-[ext_resource type="Texture2D" uid="uid://cbipfplwegy03" path="res://skeleright4.png" id="5_ar8e5"]
-[ext_resource type="Texture2D" uid="uid://bob280stmg7au" path="res://skeleleft4.png" id="5_epc7x"]
-[ext_resource type="Texture2D" uid="uid://th1ibkdvqkm8" path="res://skeleright5.png" id="6_doop2"]
-[ext_resource type="Texture2D" uid="uid://dp8utv3vyu4tp" path="res://skeleleft5.png" id="6_o7rgc"]
-[ext_resource type="Texture2D" uid="uid://bogg0qqc47hxv" path="res://skeleright6.png" id="7_5hcft"]
-[ext_resource type="Texture2D" uid="uid://oseha57g4107" path="res://skeleleft6.png" id="7_kdav3"]
-[ext_resource type="Texture2D" uid="uid://u33pjkxqu510" path="res://skeleleft7.png" id="8_jpbtr"]
-[ext_resource type="Texture2D" uid="uid://cfb5pwlxksvej" path="res://skeleright7.png" id="8_nnovl"]
-[ext_resource type="Texture2D" uid="uid://d2tu85pivxs5d" path="res://skeleright8.png" id="9_jmwgi"]
-[ext_resource type="Texture2D" uid="uid://b3phnyhp1obvg" path="res://skeleleft8.png" id="9_qgdfx"]
+[ext_resource type="Texture2D" uid="uid://v4580yid2sux" path="res://d31bdd18-a39f-4453-aea5-7091ecda0cc7_removalai_preview.png" id="2_qi2p4"]
 
-<<<<<<< Updated upstream
-=======
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
-size = Vector2(31, 98)
-
->>>>>>> Stashed changes
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4gyqm"]
-size = Vector2(29, 96.5)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_8q1g1"]
-animations = [{
-"frames": [{
-"duration": 2.0,
-"texture": ExtResource("2_g2u8i")
-}, {
-"duration": 2.0,
-"texture": ExtResource("3_otto8")
-}, {
-"duration": 2.0,
-"texture": ExtResource("4_8q82m")
-}, {
-"duration": 2.0,
-"texture": ExtResource("5_epc7x")
-}, {
-"duration": 2.0,
-"texture": ExtResource("6_o7rgc")
-}, {
-"duration": 2.0,
-"texture": ExtResource("7_kdav3")
-}, {
-"duration": 2.0,
-"texture": ExtResource("8_jpbtr")
-}, {
-"duration": 2.0,
-"texture": ExtResource("9_qgdfx")
-}],
-"loop": 1,
-"name": &"Left",
-"speed": 30.0
-}, {
-"frames": [{
-"duration": 2.0,
-"texture": ExtResource("2_dxifv")
-}, {
-"duration": 2.0,
-"texture": ExtResource("3_pwjut")
-}, {
-"duration": 2.0,
-"texture": ExtResource("4_n0g06")
-}, {
-"duration": 2.0,
-"texture": ExtResource("5_ar8e5")
-}, {
-"duration": 2.0,
-"texture": ExtResource("6_doop2")
-}, {
-"duration": 2.0,
-"texture": ExtResource("7_5hcft")
-}, {
-"duration": 2.0,
-"texture": ExtResource("8_nnovl")
-}, {
-"duration": 2.0,
-"texture": ExtResource("9_jmwgi")
-}],
-"loop": 1,
-"name": &"Right",
-"speed": 30.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_4gyqm")
-}],
-"loop": 1,
-"name": &"idle",
-"speed": 5.0
-}]
+size = Vector2(135, 96.5)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_8q1g1"]
-radius = 317.309
+radius = 441.01813
 
-<<<<<<< Updated upstream
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
 size = Vector2(136, 98)
 
 [node name="Enemy" type="CharacterBody2D" unique_id=2112138362 node_paths=PackedStringArray("player")]
-=======
-[node name="Enemy" type="CharacterBody2D" unique_id=2112138362 node_paths=PackedStringArray("player", "sprite_2d")]
->>>>>>> Stashed changes
 script = ExtResource("1_4gyqm")
 player = NodePath(".")
-sprite_2d = NodePath("Sprite2D")
 
-<<<<<<< Updated upstream
-=======
-[node name="Hitbox" type="Area2D" parent="." unique_id=2061415186]
-collision_layer = 3
-collision_mask = 3
-
-[node name="hitboxCollision" type="CollisionShape2D" parent="Hitbox" unique_id=1362248148]
-position = Vector2(-1.5, 0)
-shape = SubResource("RectangleShape2D_8q1g1")
-
->>>>>>> Stashed changes
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=320096943]
-position = Vector2(-1.5, -0.25)
+position = Vector2(-2.5, -0.25)
 shape = SubResource("RectangleShape2D_4gyqm")
 disabled = true
 
-[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1370356939]
-position = Vector2(1, -3)
-scale = Vector2(2.0680194, 2.0680194)
-sprite_frames = SubResource("SpriteFrames_8q1g1")
-animation = &"Left"
-frame_progress = 0.9191896
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=209815546]
+scale = Vector2(0.25603864, 0.25603864)
+texture = ExtResource("2_qi2p4")
 
 [node name="ChaseArea" type="Area2D" parent="." unique_id=1352869852]
 
 [node name="chaseCollision" type="CollisionShape2D" parent="ChaseArea" unique_id=164836607]
+position = Vector2(-1, 1)
 shape = SubResource("CircleShape2D_8q1g1")
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=2061415186]
